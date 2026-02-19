@@ -1,109 +1,103 @@
-<<<<<<< HEAD
-# 🎨 Hand Painter — Dessin avec la main
+# 🎨 Hand Painter — ULTIMATE EDITION
 
-Projet Python qui utilise ta **caméra** + **MediaPipe** pour détecter ta main et te laisser **dessiner dans les airs** !
+> Draw in the air with your hand. No mouse, no tablet — just your webcam and your fingers.
+
+Built with **MediaPipe**, **OpenCV** and **Python**, featuring a dark neon UI with smooth animations, 6 hand gestures, real-time neon brush strokes, undo stack, eraser, and a built-in tutorial guide.
 
 ---
 
-## 📦 Installation
+## ✨ Features
 
-### 1. Ouvre VS Code dans ce dossier
+- 🖐 **Real-time hand tracking** via MediaPipe (21 landmarks)
+- 🌈 **9 neon colors** + eraser with animated glow strokes
+- 🎮 **6 smart gestures** — no button clicks needed
+- 🖥 **Modern dark glassmorphism UI** — animated panel, toasts, cursor glow
+- ↩️ **Undo stack** (30 levels)
+- 💾 **Save your drawing** as PNG
+- 📖 **Built-in animated guide** (press SPACE)
 
+---
+
+## 🖐 Gestures
+
+| Gesture | Action |
+|---|---|
+| ☝️ Index finger only | **Draw** |
+| ✌️ Index + Middle (V) | **Pause** / lift pen |
+| 🤟 Index + Middle + Ring | **Eraser mode** |
+| 🖐 Full open hand (≥4 fingers) | **Next color** |
+| 👍 Thumb only | **Next brush size** |
+| ✊ Fist held 1.5s | **Clear canvas** |
+
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Key | Action |
+|---|---|
+| `SPACE` | Show / hide guide |
+| `E` | Toggle eraser ON/OFF |
+| `Z` | Undo |
+| `C` | Clear canvas |
+| `S` | Save drawing as PNG |
+| `Q` / `Esc` | Quit |
+
+---
+
+## 🚀 Installation
 ```bash
-cd hand_painter
-code .
-```
+# 1. Clone the repo
+git clone https://github.com/YOUR_USERNAME/hand-painter-ultimate.git
+cd hand-painter-ultimate
 
-### 2. Crée un environnement virtuel (recommandé)
-
-```bash
-# Windows
+# 2. (Recommended) Create a virtual environment
 python -m venv venv
-venv\Scripts\activate
+venv\Scripts\activate      # Windows
+source venv/bin/activate   # Mac / Linux
 
-# Mac / Linux
-python3 -m venv venv
-source venv/bin/activate
-```
-
-### 3. Installe les bibliothèques
-
-```bash
+# 3. Install dependencies
 pip install -r requirements.txt
-```
 
----
-
-## ▶️ Lancer le projet
-
-```bash
+# 4. Run!
 python hand_painter.py
 ```
 
 ---
 
-## 🖐️ Gestes de la main
-
-| Geste | Action |
-|-------|--------|
-| ☝️ **1 doigt (index)** | Dessiner |
-| ✌️ **2 doigts (index + majeur)** | Pause / lever le stylo |
-| ✊ **Poing fermé** | Effacer tout le dessin |
-| 👍 **Pouce seul** | Changer la taille du pinceau |
-
----
-
-## 🖱️ Interface (barre gauche)
-
-- **Clique** sur une couleur pour la sélectionner
-- **Clique** sur "Gomme" pour effacer
-- **Clique** sur les cercles pour changer la taille
-
----
-
-## ⌨️ Raccourcis clavier
-
-| Touche | Action |
-|--------|--------|
-| `Q` ou `Échap` | Quitter |
-| `C` | Effacer le dessin |
-| `S` | Sauvegarder le dessin (PNG) |
-
----
-
-## 🎨 Couleurs disponibles
-
-Rouge, Vert, Bleu, Jaune, Violet, Orange, Blanc, Cyan
-
----
-
-## 🛠️ Structure du projet
-
+## 📦 Requirements
 ```
-hand_painter/
-├── hand_painter.py    # Code principal
-├── requirements.txt   # Bibliothèques nécessaires
-└── README.md          # Ce fichier
+mediapipe>=0.10.0
+opencv-python>=4.8.0
+numpy>=1.24.0
 ```
 
 ---
 
-## 💡 Conseils
+## 💡 Tips for best results
 
-- Assure-toi d'avoir **un bon éclairage** pour que MediaPipe détecte ta main correctement
-- Garde ta main à **30-60 cm** de la caméra
-- Dessine **lentement** pour avoir des traits plus précis
-- Le **lissage** est intégré pour éviter les tremblements
+- Use **good front lighting** for accurate hand detection
+- Keep your hand **40–70 cm** from the camera
+- **Slow movements** = clean strokes / **Fast** = dynamic lines
+- Click the **left panel** with your mouse to select colors & tools too
 
 ---
 
-## 🔧 Personnalisation (dans `hand_painter.py`)
+## 🛠 Tech Stack
 
-```python
-SMOOTHING = 0.4      # 0 = aucun lissage, 0.9 = très lissé
-BRUSH_SIZES = [3, 6, 10, 16, 25]  # Tailles disponibles
-```
-=======
-# hand-painter-ultimate
-🎨 Draw in the air with your hand! Real-time AI painting app using MediaPipe hand tracking, OpenCV &amp; Python — neon UI, 6 smart gestures, undo, eraser, color palette &amp; more.
->>>>>>> e156e2ff2dc9fb5af11473094243f976492d1ad6
+| Library | Role |
+|---|---|
+| `mediapipe` | Hand landmark detection (21 points) |
+| `opencv-python` | Camera capture, drawing, UI rendering |
+| `numpy` | Canvas buffer, image processing |
+
+---
+
+## 📸 Demo
+
+> *(Add a screenshot or GIF of your app running here)*
+
+---
+
+## 📄 License
+
+MIT License — free to use, modify and share.
