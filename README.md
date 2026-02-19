@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎨 Hand Painter — Dessin avec la main
 
 Projet Python qui utilise ta **caméra** + **MediaPipe** pour détecter ta main et te laisser **dessiner dans les airs** !
@@ -102,3 +103,7 @@ hand_painter/
 SMOOTHING = 0.4      # 0 = aucun lissage, 0.9 = très lissé
 BRUSH_SIZES = [3, 6, 10, 16, 25]  # Tailles disponibles
 ```
+=======
+# hand-painter-ultimate
+🎨 Draw in the air with your hand! Real-time AI painting app using MediaPipe hand tracking, OpenCV &amp; Python — neon UI, 6 smart gestures, undo, eraser, color palette &amp; more.
+>>>>>>> e156e2ff2dc9fb5af11473094243f976492d1ad6
